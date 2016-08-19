@@ -2,7 +2,7 @@ Options for rendering musicXML "in the browser" (this is an editable page so add
 
  **commercial closed source "embeddable" options:**
 
-musescore.com (one pro license for whatever you want, including from "multiple other users of your website" $60/yr)
+musescore.com (one pro license for whatever you want, including from "multiple other users of your website" $49/yr)
 
 soundslice.com "$0.50/user/month" or "$50/month for free music websites" (at least that's what they quoted me)
 
