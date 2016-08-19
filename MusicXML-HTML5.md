@@ -14,3 +14,4 @@ vexflow itself doesn't "do" musicxml but [here](https://github.com/0xfe/vexflow/
 
 
 related: http://stackoverflow.com/a/27191517/32453
+http://www.musicxml.com/software/ (though hard to search through all the options)
