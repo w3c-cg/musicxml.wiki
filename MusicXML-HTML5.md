@@ -1,6 +1,6 @@
 Options for rendering musicXML "in the browser"
 
-**commercial closed source "embeddable" options: **
+ **commercial closed source "embeddable" options:**
 
 musescore.com (one pro license for whatever you want, $60/yr)
 
