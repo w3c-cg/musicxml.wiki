@@ -1,4 +1,4 @@
-Options for rendering musicXML "in the browser"
+Options for rendering musicXML "in the browser" (this is an editable page so add more if you find any!)
 
  **commercial closed source "embeddable" options:**
 
@@ -12,11 +12,13 @@ abcweb: http://wim.vree.org/js/
 
 vexflow itself doesn't "do" musicxml but [here](https://github.com/0xfe/vexflow/issues/323) mentions some forks of it that do/might.
 
+
+
 **related:** 
 
+[list on stackoverflow](http://stackoverflow.com/a/27191517/32453) 
 
-
-[list on stackoverflow](http://stackoverflow.com/a/27191517/32453)
+alphatab doesn't [yet](https://github.com/CoderLine/alphaTab/issues/6) support musicxml
 
 http://www.musicxml.com/software/ (though hard to search through all the options and they don't seem to have much more than is listed here)
 
