@@ -17,4 +17,4 @@ related: [list on stackoverflow](http://stackoverflow.com/a/27191517/32453)
 http://www.musicxml.com/software/ (though hard to search through all the options and they don't seem to have much more than is listed here)
 
 You can, of course, generate pdf's and put those (or "thumbnail images of them") on your website, as well.
-Or record youtube play throughs of pieces.
+Or create auto-generated playback videos and put them on youtube :)
