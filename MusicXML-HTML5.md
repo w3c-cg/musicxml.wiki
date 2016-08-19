@@ -2,17 +2,15 @@ Options for rendering musicXML "in the browser" (this is an editable page so add
 
  **commercial closed source "embeddable" options:**
 
-musescore.com (one pro license for whatever you want, $60/yr)
+musescore.com (one pro license for whatever you want, including from "multiple other users of your website" $60/yr)
 
-soundslice.com "$0.50/user/month" or "$50/month for free music websites" (when I checked)
+soundslice.com "$0.50/user/month" or "$50/month for free music websites" (at least that's what they quoted me)
 
 **open source/free:**
 
 abcweb: http://wim.vree.org/js/
 
 vexflow itself doesn't "do" musicxml but [here](https://github.com/0xfe/vexflow/issues/323) mentions some forks of it that do/might.
-
-
 
 **related:** 
 
