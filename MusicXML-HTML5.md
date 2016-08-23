@@ -12,6 +12,8 @@ flat.io
 
 **open source/free:**
 
+[Verovio](http://www.verovio.org)
+
 abcweb: http://wim.vree.org/js/
 
 vexflow itself doesn't "do" musicxml but [here](https://github.com/0xfe/vexflow/issues/323) mentions some forks of it that do/might.
