@@ -6,11 +6,17 @@ musescore.com (one pro license for whatever you want, including from "multiple o
 
 soundslice.com "$0.50/user/month" or "$50/month for free music websites" (at least that's what they quoted me)
 
+noteflight.com
+
+flat.io
+
 **open source/free:**
 
 abcweb: http://wim.vree.org/js/
 
 vexflow itself doesn't "do" musicxml but [here](https://github.com/0xfe/vexflow/issues/323) mentions some forks of it that do/might.
+
+[web-musicxml-editor](https://github.com/SymphoniaIO/web-musicxml-editor) is one student project with minimal (yet) MusicXML parser
 
 **related:** 
 
