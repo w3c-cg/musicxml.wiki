@@ -12,6 +12,8 @@ flat.io
 
 **open source/free:**
 
+[OpenSheetMusicDisplay](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay)
+
 [Verovio](http://www.verovio.org): Designed for MEI, but [supports MusicXML](http://www.verovio.org/musicxml.html)
 
 abcweb: http://wim.vree.org/js/
